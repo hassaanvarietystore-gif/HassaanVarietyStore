@@ -4,13 +4,29 @@
 
 document.addEventListener('DOMContentLoaded', function() {
 
-  /* ====== LOADER ====== */
+  /* ====== LOADER — reveal the page only when images are ready ====== */
+  /* Waits for the page (and its eager images) to load so the site
+     appears with images already in place — min 700ms, max 3.2s. */
   const loader = document.querySelector('.loader-screen');
   if (loader) {
-    setTimeout(() => {
-      loader.classList.add('hidden');
-      setTimeout(() => loader.remove(), 500);
-    }, 800);
+    const MIN_MS = 700;
+    const MAX_MS = 3200;
+    const start = performance.now();
+    const pageReady = new Promise((resolve) => {
+      if (document.readyState === 'complete') {
+        resolve();
+      } else {
+        window.addEventListener('load', resolve, { once: true });
+        setTimeout(resolve, MAX_MS);
+      }
+    });
+    pageReady.then(() => {
+      const remaining = Math.max(0, MIN_MS - (performance.now() - start));
+      setTimeout(() => {
+        loader.classList.add('hidden');
+        setTimeout(() => loader.remove(), 500);
+      }, remaining);
+    });
   }
 
   /* ====== ANNOUNCEMENT BAR CLOSE ====== */
@@ -213,3 +229,27 @@ document.addEventListener('DOMContentLoaded', function() {
   }
 
 });
+
+/* ============================================================
+   INSTANT IMAGES — Service Worker + background cache warming
+   Registers sw.js which serves every image from cache
+   (instant loads) and pre-caches all site images in the
+   background so later pages open instantly on first visit.
+   ============================================================ */
+if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.protocol === 'http:')) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('sw.js')
+      .then(function (reg) {
+        const askToWarm = function () {
+          if (reg.active) reg.active.postMessage({ type: 'warm-images' });
+        };
+        askToWarm();
+        if (navigator.serviceWorker.ready) {
+          navigator.serviceWorker.ready.then(function (r) {
+            if (r.active) r.active.postMessage({ type: 'warm-images' });
+          }).catch(function () {});
+        }
+      })
+      .catch(function () { /* service worker unavailable — site still works */ });
+  });
+}
