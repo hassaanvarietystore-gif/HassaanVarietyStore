@@ -1,2 +1,2 @@
-# HassaanVarietyStore
-HASSAAN VARIETY STORE — Har Roz Ki Cheez, Ek Hi Jagah! ✅ Stationery · Electrical · Hardware · Plumbing · Mobile Accessories &amp; Repair — Chattal, Chakwal.
+# HASSAAN-VARIETY-STORE
+🛒 A modern, responsive e-commerce web application for Hassaan Variety Store. Features a highly optimized splash screen, customized branding, and a clean user interface tailored for seamless desktop and mobile browsing.

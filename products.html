@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products — Hassaan Variety Store | All Categories</title>
+  <meta name="description" content="Shop stationery, electrical, hardware, plumbing, tailoring, jewelry, toys & mobile accessories at Hassaan Variety Store, Chattal, Chakwal.">
+  <meta name="keywords" content="Hassaan Variety Store, Chattal shop, Chakwal variety store, stationery, hardware, electrical, plumbing, tailoring">
+  <meta name="author" content="Hassaan Variety Store">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" type="image/png" href="https://i.ibb.co/rR1Xzw17/Green-background-with-white-badge-202607021301-Photoroom.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    .product-img-placeholder {
+      height: 160px; background: linear-gradient(135deg, var(--blue-soft), var(--light-gray));
+      display: flex; align-items: center; justify-content: center; position: relative;
+    }
+    .product-img-placeholder .placeholder-content { text-align: center; color: var(--medium-gray); }
+    .product-img-placeholder .placeholder-content i { font-size: 40px; margin-bottom: 8px; display: block; color: var(--primary); }
+    .product-img-placeholder .placeholder-content small { font-size: 11px; }
+    .prod-img { width: 100%; height: 160px; object-fit: cover; display: block; }
+  </style>
+</head>
+<body>
+  <div class="loader-screen"><div class="loader-logo"><img src="https://i.ibb.co/rR1Xzw17/Green-background-with-white-badge-202607021301-Photoroom.png" alt="Hassaan Variety Store Logo"></div><div class="loader-brand-text"><span class="loader-brand-main">HASSAAN</span><span class="loader-brand-sub">VARIETY STORE</span></div></div>
+  <div class="announcement-bar"><div class="marquee-wrap"><div class="marquee-content">🎉 Special Offers Available! &nbsp;&nbsp;|&nbsp;&nbsp; 📱 Mobile Packages & Recharge &nbsp;&nbsp;|&nbsp;&nbsp; 🔧 Home Appliance Repair &nbsp;&nbsp;|&nbsp;&nbsp; 💳 JazzCash & EasyPaisa &nbsp;&nbsp;|&nbsp;&nbsp; 📦 WhatsApp Group for Orders! &nbsp;&nbsp; Call: 03207789641</div></div><button class="announcement-close" aria-label="Close">&times;</button></div>
+  
+  <nav class="navbar"><div class="nav-container"><a href="index.html" class="nav-brand"><div class="nav-logo"><img src="https://i.ibb.co/rR1Xzw17/Green-background-with-white-badge-202607021301-Photoroom.png" alt="Hassaan Variety Store Logo"></div><div class="nav-brand-text"><span class="nav-brand-main">HASSAAN</span><span class="nav-brand-sub">VARIETY STORE</span></div></a><div class="nav-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="products.html" class="active">Products</a><div class="nav-dropdown"><a href="services.html">Services <i class="fas fa-caret-down dd-arrow"></i></a><div class="nav-dd-menu"><a href="packages.html"><i style="background:linear-gradient(135deg,#3B82F6,#1E3A8A);" class="fas fa-sim-card"></i> Mobile Packages</a><div class="dd-divider"></div><a href="wallet.html"><i style="background:linear-gradient(135deg,#10B981,#059669);" class="fas fa-wallet"></i> JazzCash & EasyPaisa</a></div></div><a href="arrivals.html">Construction Supplies</a><a href="repairs.html">Repairs</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></div><div class="nav-right"><a href="tel:03207789641" class="nav-phone">📞 03207789641</a><a href="https://wa.me/923207789641" class="nav-wa-btn" target="_blank">💬 WhatsApp</a></div><button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button></div></nav>
+  
+  <div class="mobile-menu"><a href="index.html">Home</a><a href="about.html">About</a><a href="products.html" class="active">Products</a><a href="services.html" class="mobile-dd-toggle">Services <i class="fas fa-caret-down dd-arrow"></i></a><div class="mobile-dd-sub"><a href="packages.html">📱 Mobile Packages</a><a href="wallet.html">💳 JazzCash & EasyPaisa</a></div><a href="arrivals.html">Construction Supplies</a><a href="repairs.html">Repairs</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a><div class="mobile-social"><a href="https://web.facebook.com/profile.php?id=100085470305528" target="_blank"><i class="fab fa-facebook-f"></i></a><a href="https://wa.me/923207789641" target="_blank"><i class="fab fa-whatsapp"></i></a><a href="tel:03207789641"><i class="fas fa-phone"></i></a></div></div>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Our Products</h1>
+      <p>Everything You Need, All in One Place</p>
+      <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Products</span></div>
+    </div>
+  </section>
+
+  <!-- Filter Tabs -->
+  <section style="background: var(--white); padding: 20px 0;">
+    <div class="container">
+      <div class="filter-tabs">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="stationery">📝 Stationery</button>
+        <button class="filter-btn" data-filter="electrical">💡 Electrical</button>
+        <button class="filter-btn" data-filter="hardware">🔧 Hardware</button>
+        <button class="filter-btn" data-filter="plumbing">🔩 Plumbing</button>
+        <button class="filter-btn" data-filter="tailoring">🧵 Tailoring</button>
+        <button class="filter-btn" data-filter="jewelry">💎 Jewelry</button>
+        <button class="filter-btn" data-filter="seasonal">🎉 Seasonal</button>
+        <button class="filter-btn" data-filter="toys">🧒 Toys</button>
+        <button class="filter-btn" data-filter="mobile-acc">📱 Mobile Accessories</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Categories -->
+  <section class="section-padding" style="background: var(--off-white);">
+    <div class="container">
+
+      <!-- Stationery -->
+      <div id="stationery" class="product-category" data-category="stationery">
+        <div class="product-category-header"><span class="cat-icon">📝</span><div><h2>Stationery & Creativity</h2><p>Complete stationery for students, offices, and creative minds.</p></div></div>
+        <div class="products-grid">
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/r2y73279/1782410354972-019effee-8112-7cb3-9b9d-a0b82aaa3256-1.png" alt="Pens and Pencils"><div class="product-info"><h4>Pens & Pencils</h4><p>Wide variety of pens and pencils for every need</p><div class="product-price">Affordable Range</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20Pens%20and%20Pencils" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/BV6vvtm6/Photorealistic-documentary-product-photograph-taken-202606252313-1.jpg" alt="Erasers & Sharpeners"><div class="product-info"><h4>Erasers & Sharpeners</h4><p>Quality erasers and sharpeners for students</p><div class="product-price">Affordable Range</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20Erasers" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/8nTyZ99z/Photorealistic-documentary-product-photograph-taken-202606291215.jpg" alt="Notebooks & Papers"><div class="product-info"><h4>Notebooks & Papers</h4><p>Notebooks, registers, and paper in all sizes</p><div class="product-price">Affordable Range</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20Notebooks" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/tpw5mHnJ/A-vibrant-colorful-display-of-202606252314.jpg" alt="Glue & Adhesives"><div class="product-info"><h4>Glue & Adhesives</h4><p>All types of glue sticks and adhesives</p><div class="product-price">Affordable Range</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20Glue" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/hFJ4HCCf/SCENE-CONCEPT-An-organized-202606252312.jpg" alt="Glitter & Craft Items"><div class="product-info"><h4>Glitter & Craft Items</h4><p>Sparkle and craft supplies for creativity</p><div class="product-price">Affordable Range</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20Craft%20Items" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/dwWYLy94/SCENE-CONCEPT-A-stacked-202606252309.jpg" alt="School Supplies Set"><div class="product-info"><h4>School Supplies Set</h4><p>Complete school supply sets for students</p><div class="product-price">Contact for Price</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20School%20Supplies" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+        </div>
+      </div>
+
+      <!-- Electrical -->
+      <div id="electrical" class="product-category" data-category="electrical">
+        <div class="product-category-header"><span class="cat-icon">💡</span><div><h2>Electrical Items</h2><p>Reliable electrical products for every home and office need.</p></div></div>
+        <div class="products-grid">
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/XrC1c9r1/Photorealistic-documentary-product-photograph-taken-202606262022.jpg" alt="LED Light Bulbs"><div class="product-info"><h4>LED Light Bulbs</h4><p>Energy-saving LED bulbs in all wattages</p><div class="product-price">Affordable Range</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20LED%20Bulbs" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/Kc6DYVyK/Photorealistic-documentary-product-photograph-taken-202606262056-1.jpg" alt="Electrical Accessories"><div class="product-info"><h4>Electrical Accessories</h4><p>Essential electrical accessories for home and office use</p><div class="product-price">Affordable Range</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20Electrical%20Accessories" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/Jj8V1Tqh/Photorealistic-documentary-product-photograph-taken-202606262030-1.jpg" alt="Switches & Sockets"><div class="product-info"><h4>Switches & Sockets</h4><p>Quality switches and power outlets</p><div class="product-price">Affordable Range</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20Switches" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/0jxYJ4Mt/Photorealistic-documentary-product-photograph-taken-202606262033.jpg" alt="Electric Wire"><div class="product-info"><h4>Electric Wire</h4><p>Quality electric wire sold per meter</p><div class="product-price">Contact for Price</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20Electric%20Wire" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/Zp7mCdYz/Photorealistic-documentary-product-photograph-taken-202606262035.jpg" alt="Extension Cords"><div class="product-info"><h4>Extension Cords</h4><p>Multi-plug extension cords available</p><div class="product-price">Affordable Range</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20Extension%20Cords" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/LzRN5wqH/text-Photorealistic-documentary-product-photograph-202606262254.jpg" alt="Electric Pipes & Fittings"><div class="product-info"><h4>Electric Pipes & Fittings</h4><p>Electric pipes, conduits, and fittings for safe wiring installations</p><div class="product-price">Affordable Range</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20Electric%20Pipes%20and%20Fittings" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+        </div>
+      </div>
+
+      <!-- Hardware -->
+      <div id="hardware" class="product-category" data-category="hardware">
+        <div class="product-category-header"><span class="cat-icon">🔧</span><div><h2>Hardware & Tools</h2><p>Strong and reliable tools and hardware for repairs and projects.</p></div></div>
+        <div class="products-grid">
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/prJPvNp1/Photorealistic-documentary-product-photograph-taken-202606271007.jpg" alt="Door Hinges, Tower Bolts & Latches"><div class="product-info"><h4>Door Hinges, Tower Bolts & Latches</h4><p>Essential door fitting hardware for homes and shops</p><div class="product-price">Contact for Price</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20Door%20Hinges%2C%20Tower%20Bolts%20and%20Latches" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/FLkwjnqq/Photorealistic-documentary-product-photograph-taken-202606271002-1.jpg" alt="Screwdriver Sets"><div class="product-info"><h4>Screwdriver Sets</h4><p>Complete screwdriver sets for all needs</p><div class="product-price">Contact for Price</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20Screwdriver%20Sets" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/XxgTt58p/Photorealistic-documentary-product-photograph-taken-202606271002.jpg" alt="Hose Clamps / Jubilee Clips"><div class="product-info"><h4>Hose Clamps / Jubilee Clips</h4><p>Strong clamps and clips for pipe and hose fastening</p><div class="product-price">Contact for Price</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20Hose%20Clamps%20Jubilee%20Clips" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/mrnTwj8P/A-meticulously-organized-top-down-flat-lay-202606262103.jpg" alt="Screws, Nuts & Bolts"><div class="product-info"><h4>Screws, Nuts & Bolts</h4><p>All sizes of screws, nuts and bolts</p><div class="product-price">Affordable Range</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20Screws" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/Q3JdGGVP/text-Photorealistic-documentary-product-photograph-202606270953.jpg" alt="Sandpaper"><div class="product-info"><h4>Sandpaper</h4><p>Smooth finishing sandpaper in multiple grits</p><div class="product-price">Affordable Range</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20Sandpaper" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/TxDmYjx4/Photorealistic-documentary-product-photograph-taken-202606262116.jpg" alt="Measuring Tapes"><div class="product-info"><h4>Measuring Tapes</h4><p>Accurate measuring tapes</p><div class="product-price">Affordable Range</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20Measuring%20Tapes" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/h185J0k4/Photorealistic-documentary-product-photograph-taken-202606262108.jpg" alt="Paints and Brushes"><div class="product-info"><h4>Paints and Brushes</h4><p>Paint supplies and brushes for home improvement work</p><div class="product-price">Affordable Range</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20Paints%20and%20Brushes" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/Wjq9VsT/Photorealistic-documentary-product-photograph-taken-202606262116-1.jpg" alt="Locks"><div class="product-info"><h4>Locks</h4><p>Door locks and safety locks for home and shop security</p><div class="product-price">Affordable Range</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20Locks" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+        </div>
+      </div>
+
+      <!-- Plumbing -->
+      <div id="plumbing" class="product-category" data-category="plumbing">
+        <div class="product-category-header"><span class="cat-icon">🔩</span><div><h2>Plumbing Supplies</h2><p>Quality plumbing products for every installation and repair.</p></div></div>
+        <div class="products-grid">
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/nqnr4Bjf/Photorealistic-documentary-product-photograph-of-202606262246.jpg" alt="PVC Pipes"><div class="product-info"><h4>PVC Pipes</h4><p>PVC pipes in all standard sizes</p><div class="product-price">Contact for Price</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20PVC%20Pipes" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/Kx8m9Trg/Photorealistic-product-photograph-of-organized-202606262245.jpg" alt="PVC Fittings"><div class="product-info"><h4>PVC Fittings</h4><p>PVC fittings including connectors, elbows, tees and more</p><div class="product-price">Affordable Range</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20PVC%20Fittings" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/XZZ8ZJZY/Photorealistic-documentary-retail-photograph-focusing-202606262246.jpg" alt="PPR Pipes"><div class="product-info"><h4>PPR Pipes</h4><p>Durable PPR pipes for hot and cold water systems</p><div class="product-price">Contact for Price</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20PPR%20Pipes" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/wNC86Chk/Photorealistic-documentary-product-photograph-taken-202606262245-1.jpg" alt="PPR Fittings"><div class="product-info"><h4>PPR Fittings</h4><p>PPR elbows, tees, sockets and fitting accessories</p><div class="product-price">Affordable Range</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20PPR%20Fittings" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/HTgFNFY3/Photorealistic-documentary-product-photograph-taken-202606262245.jpg" alt="Taps & Faucets"><div class="product-info"><h4>Taps & Faucets</h4><p>Quality taps for kitchen and bathroom</p><div class="product-price">Contact for Price</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20Taps" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/rKRc0j3x/Photorealistic-documentary-retail-photograph-of-202606262245.jpg" alt="Ball Valves"><div class="product-info"><h4>Ball Valves</h4><p>Durable ball valves for water control</p><div class="product-price">Contact for Price</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20Ball%20Valves" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/0j6JD0Zj/Photorealistic-documentary-retail-photograph-of-202606262246.jpg" alt="Geyser & Washing Machine Pipes"><div class="product-info"><h4>Geyser & Washing Machine Pipes</h4><p>Flexible pipes and connection lines for geysers and washing machines</p><div class="product-price">Affordable Range</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20Geyser%20and%20Washing%20Machine%20Pipes" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+        </div>
+      </div>
+
+      <!-- Tailoring -->
+      <div id="tailoring" class="product-category" data-category="tailoring">
+        <div class="product-category-header"><span class="cat-icon">🧵</span><div><h2>Tailoring & Sewing</h2><p>Everything a tailor or home stitcher needs in one place.</p></div></div>
+        <div class="products-grid">
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/99M9FsgH/Photorealistic-documentary-close-up-product-photograph-202606262209.jpg" alt="Thread Spools"><div class="product-info"><h4>Thread Spools</h4><p>Complete color range of thread spools</p><div class="product-price">Affordable Range</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20Thread%20Spools" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/mFRwfhM9/Photorealistic-documentary-close-up-product-photograph-202606262209-2.jpg" alt="Sewing Needles"><div class="product-info"><h4>Sewing Needles</h4><p>All types of hand and machine needles</p><div class="product-price">Affordable Range</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20Needles" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/VYYDK0Wd/Photorealistic-documentary-close-up-product-photograph-202606262209-1.jpg" alt="Buttons"><div class="product-info"><h4>Buttons</h4><p>Wide variety of buttons for all garments</p><div class="product-price">Affordable Range</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20Buttons" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/wFDhrJzD/Photorealistic-documentary-close-up-product-photograph-202606262214.jpg" alt="Zipper and Elastic"><div class="product-info"><h4>Zipper and Elastic</h4><p>Quality zippers and elastic materials in multiple sizes</p><div class="product-price">Affordable Range</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20Zipper%20and%20Elastic" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/SDMDhLK3/Photorealistic-close-up-product-photograph-taken-202606262229.jpg" alt="Hooks, Snap Buttons & Sewing Bobbins"><div class="product-info"><h4>Hooks, Snap Buttons & Sewing Bobbins</h4><p>Essential tailoring accessories including hooks, snap buttons, and sewing bobbins</p><div class="product-price">Affordable Range</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20Hooks%2C%20Snap%20Buttons%20and%20Sewing%20Bobbins" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/KxtRj1Pv/Photorealistic-documentary-close-up-product-photograph-202606262208.jpg" alt="Measurement & Cutting Essentials"><div class="product-info"><h4>Measurement & Cutting Essentials</h4><p>Measuring and cutting tools for accurate tailoring work</p><div class="product-price">Affordable Range</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20Measurement%20and%20Cutting%20Essentials" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+        </div>
+      </div>
+
+      <!-- Jewelry -->
+      <div id="jewelry" class="product-category" data-category="jewelry">
+        <div class="product-category-header"><span class="cat-icon">💎</span><div><h2>Jewelry & Novelty</h2><p>Beautiful accessories, jewelry, and gift items for every occasion.</p></div></div>
+        <div class="products-grid">
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/G4kGYG8X/Photorealistic-documentary-close-up-product-photograph-202606262209-3.jpg" alt="Girls' Jewelry"><div class="product-info"><h4>Girls' Jewelry</h4><p>Beautiful girls' jewelry and fashion accessories for everyday wear</p><div class="product-price">Affordable Range</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20Girls%27%20Jewelry" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/mkGDQ5V/Photorealistic-documentary-close-up-product-photograph-202606262139.jpg" alt="Hair Accessories"><div class="product-info"><h4>Hair Accessories</h4><p>Clips, bands, and hair accessories</p><div class="product-price">Affordable Range</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20Hair%20Accessories" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/kgBycp1b/Photorealistic-documentary-close-up-product-photograph-202606262137.jpg" alt="Gift Items"><div class="product-info"><h4>Gift Items</h4><p>Perfect gifts and decorative pieces</p><div class="product-price">Contact for Price</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20Gift%20Items" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+        </div>
+      </div>
+
+      <!-- Seasonal -->
+      <div id="seasonal" class="product-category" data-category="seasonal">
+        <div class="product-category-header"><span class="cat-icon">🎉</span><div><h2>Seasonal Items</h2><p>Festival-ready products for every celebration throughout the year.</p></div></div>
+        <div class="products-grid">
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/9MvWRFc/Photorealistic-documentary-product-photograph-taken-202606262132.jpg" alt="Eid-ul-Fitr Items"><div class="product-info"><h4>Eid-ul-Fitr Items</h4><p>Festive decorations and greeting cards</p><div class="product-price">Seasonal</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20Eid-ul-Fitr%20Items" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/wFpX4nyb/Photorealistic-documentary-product-photograph-taken-202606262129.jpg" alt="14 August Items"><div class="product-info"><h4>14 August Items</h4><p>Pakistani flags and decorations</p><div class="product-price">Seasonal</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%2014%20August%20Items" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+        </div>
+      </div>
+
+      <!-- Toys -->
+      <div id="toys" class="product-category" data-category="toys">
+        <div class="product-category-header"><span class="cat-icon">🧒</span><div><h2>Children's Toys</h2><p>Fun, safe, and affordable toys for children of all ages.</p></div></div>
+        <div class="products-grid">
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/6RnM8VGL/Photorealistic-documentary-product-photograph-taken-202606262125.jpg" alt="Educational Toys"><div class="product-info"><h4>Educational Toys</h4><p>Learning through play — educational toys</p><div class="product-price">Affordable Range</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20Educational%20Toys" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/4n7ZyzHV/Photorealistic-documentary-product-photograph-taken-202606262126.jpg" alt="Fun & Play Toys"><div class="product-info"><h4>Fun & Play Toys</h4><p>Exciting toys for hours of entertainment</p><div class="product-price">Affordable Range</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20Fun%20Toys" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+
+        </div>
+      </div>
+
+      <!-- Mobile Accessories (NEW) -->
+      <div id="mobile-acc" class="product-category" data-category="mobile-acc">
+        <div class="product-category-header"><span class="cat-icon">📱</span><div><h2>Mobile Accessories</h2><p>All types of mobile accessories and charging solutions.</p></div></div>
+        <div class="products-grid">
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/PvkrhdJm/Photorealistic-documentary-product-photograph-taken-202606262119.jpg" alt="Mobile Chargers"><div class="product-info"><h4>Mobile Chargers</h4><p>Fast chargers for all phone models</p><div class="product-price">Starting Rs. 150</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20Mobile%20Chargers" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/C3t2y2mc/Photorealistic-documentary-product-photograph-taken-202606272008.jpg" alt="Handsfree / Earphones"><div class="product-info"><h4>Handsfree / Earphones</h4><p>Wired and wireless handsfree available</p><div class="product-price">Starting Rs. 100</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20Handsfree" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/21bNRxny/text-Photorealistic-documentary-product-photograph-202606272011.jpg" alt="USB Cables"><div class="product-info"><h4>USB Cables</h4><p>USB Type-C, Micro USB, Lightning cables</p><div class="product-price">Starting Rs. 80</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20USB%20Cables" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/bMyj7nXN/Photorealistic-documentary-product-photograph-taken-202606262120.jpg" alt="Emergency Lights"><div class="product-info"><h4>Emergency Lights</h4><p>Portable emergency lights and rechargeable lighting solutions</p><div class="product-price">Starting Rs. 100</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20Emergency%20Lights" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/zhSr4rHP/Photorealistic-documentary-product-photograph-taken-202606272011.jpg" alt="Card Readers & OTG"><div class="product-info"><h4>Card Readers &amp; OTG</h4><p>Card readers and OTG accessories for quick data transfer</p><div class="product-price">Starting Rs. 120</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20Card%20Readers%20and%20OTG" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+          <div class="product-card animate-on-scroll"><img class="prod-img" src="https://i.ibb.co/TxRtcPcZ/text-Photorealistic-documentary-product-photograph-202606272024.jpg" alt="TV Remotes"><div class="product-info"><h4>TV Remotes</h4><p>Remote controls for TVs and home entertainment devices</p><div class="product-price">Starting Rs. 150</div><a href="https://wa.me/923207789641?text=Hi%20I%20want%20to%20ask%20about%20TV%20Remotes" class="product-wa-btn" target="_blank">📱 Ask on WhatsApp</a></div></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="section-padding" style="background: linear-gradient(135deg, var(--primary), var(--blue-medium));">
+    <div class="container text-center">
+      <h2 style="color: #fff; margin-bottom: 15px;">Can't Find What You Need?</h2>
+      <p style="color: rgba(255,255,255,0.9); font-size: 18px; margin-bottom: 25px;">Contact us on WhatsApp — we might have it or can arrange it for you!</p>
+      <a href="https://wa.me/923207789641?text=Hi%20I%20am%20looking%20for%20a%20product" class="btn-primary" target="_blank">💬 Ask on WhatsApp</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><div class="footer-logo"><div class="fl-box"><img src="https://i.ibb.co/rR1Xzw17/Green-background-with-white-badge-202607021301-Photoroom.png" alt="Hassaan Variety Store Logo"></div><span class="fl-text">HASSAAN VARIETY STORE</span></div><div class="footer-tagline">"Not We Have, But You Can Create"</div><p>Your trusted community store in Chattal, serving since 2020.</p><div class="footer-social"><a href="https://web.facebook.com/profile.php?id=100085470305528" target="_blank"><i class="fab fa-facebook-f"></i></a><a href="https://wa.me/923207789641" target="_blank"><i class="fab fa-whatsapp"></i></a><a href="tel:03207789641"><i class="fas fa-phone"></i></a></div></div>
+        <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="products.html">Products</a></li><li><a href="services.html">Digital Services</a></li><li><a href="arrivals.html">Construction Supplies</a></li><li><a href="repairs.html">Repair Services</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li><li><a href="services.html#return-policy">Return Policy</a></li></ul></div>
+        <div class="footer-col"><h4>Our Categories</h4><ul><li><a href="products.html">Stationery</a></li><li><a href="products.html">Electrical</a></li><li><a href="products.html">Hardware</a></li><li><a href="products.html">Plumbing</a></li><li><a href="products.html">Tailoring</a></li><li><a href="products.html">Mobile Accessories</a></li><li><a href="services.html">Digital Services</a></li></ul></div>
+        <div class="footer-col"><h4>Get in Touch</h4><ul class="footer-contact"><li><i class="fas fa-map-marker-alt"></i> Main Street, Near Farooqi Masjid, Chattal, Chakwal, Pakistan</li><li><i class="fas fa-phone"></i> <a href="tel:03207789641">03207789641</a></li><li><i class="fab fa-whatsapp"></i> <a href="https://wa.me/923207789641" target="_blank">03207789641</a></li><li><i class="fas fa-envelope"></i> <a href="mailto:hassaanvarietystore@gmail.com">hassaanvarietystore@gmail.com</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2025 Hassaan Variety Store. All Rights Reserved.</p><p>Chattal, Chakwal, Pakistan | Est. 2020 by Muhammad Sajjad</p></div>
+    </div>
+  </footer>
+
+  <div class="floating-btns"><button class="float-btn float-top" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button><a href="tel:03207789641" class="float-btn float-call"><i class="fas fa-phone"></i><span class="tooltip">Call Us</span></a><a href="https://wa.me/923207789641" class="float-btn float-wa" target="_blank"><i class="fab fa-whatsapp"></i><span class="tooltip">Chat on WhatsApp</span></a></div>
+  <script src="script.js"></script>
+</body>
+</html>

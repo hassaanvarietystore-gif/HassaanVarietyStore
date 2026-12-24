@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Repair Services — Hassaan Variety Store | Electrical & Appliance Repair</title>
+  <meta name="description" content="Professional repair services for electrical items, home appliances, and electronics at Hassaan Variety Store, Chattal, Chakwal.">
+  <meta name="keywords" content="Hassaan Variety Store, repair services, electrical repair, appliance repair, Chattal, Chakwal">
+  <meta name="author" content="Hassaan Variety Store">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" type="image/png" href="https://i.ibb.co/rR1Xzw17/Green-background-with-white-badge-202607021301-Photoroom.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    .repair-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; }
+    .repair-card {
+      background: #fff; border-radius: 16px; overflow: hidden;
+      box-shadow: var(--shadow-sm); transition: all 0.35s ease;
+    }
+    .repair-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-md); }
+    .repair-img {
+      height: 180px; background: linear-gradient(135deg, var(--primary), var(--blue-medium));
+      display: flex; align-items: center; justify-content: center;
+      position: relative;
+    }
+    .repair-img .img-placeholder {
+      text-align: center; color: #fff;
+    }
+    .repair-img .img-placeholder i { font-size: 50px; margin-bottom: 10px; display: block; }
+    .repair-img .img-placeholder p { font-size: 12px; opacity: 0.8; }
+    .repair-content { padding: 25px; }
+    .repair-content h3 { font-size: 20px; margin-bottom: 10px; color: var(--charcoal); }
+    .repair-content p { font-size: 14px; color: var(--dark-gray); margin-bottom: 15px; line-height: 1.6; }
+    .repair-features { margin-bottom: 20px; }
+    .repair-features li { font-size: 14px; color: var(--dark-gray); padding: 5px 0; padding-left: 25px; position: relative; }
+    .repair-features li::before { content: '✓'; position: absolute; left: 0; color: var(--success); font-weight: bold; }
+    .repair-btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--secondary); color: #fff; padding: 12px 24px;
+      border-radius: 8px; font-size: 14px; font-weight: 600; transition: all 0.3s;
+      width: 100%; justify-content: center;
+    }
+    .repair-btn:hover { background: var(--orange-deep); }
+    .why-repair { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 40px; }
+    .why-card {
+      background: #fff; border-radius: 14px; padding: 25px; text-align: center;
+      box-shadow: var(--shadow-sm);
+    }
+    .why-card i { font-size: 35px; color: var(--secondary); margin-bottom: 15px; }
+    .why-card h4 { font-size: 16px; margin-bottom: 8px; }
+    .why-card p { font-size: 13px; color: var(--dark-gray); }
+    @media (max-width: 1023px) {
+      .repair-grid { grid-template-columns: repeat(2, 1fr); }
+      .why-repair { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 767px) {
+      .repair-grid { grid-template-columns: 1fr; }
+      .why-repair { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <div class="loader-screen"><div class="loader-logo"><img src="https://i.ibb.co/rR1Xzw17/Green-background-with-white-badge-202607021301-Photoroom.png" alt="Hassaan Variety Store Logo"></div><div class="loader-brand-text"><span class="loader-brand-main">HASSAAN</span><span class="loader-brand-sub">VARIETY STORE</span></div></div>
+  <div class="announcement-bar"><div class="marquee-wrap"><div class="marquee-content">🎉 Special Offers Available! &nbsp;&nbsp;|&nbsp;&nbsp; 📱 Mobile Packages & Recharge &nbsp;&nbsp;|&nbsp;&nbsp; 🔧 Home Appliance Repair &nbsp;&nbsp;|&nbsp;&nbsp; 💳 JazzCash & EasyPaisa &nbsp;&nbsp;|&nbsp;&nbsp; 📦 WhatsApp Group for Orders! &nbsp;&nbsp; Call: 03207789641</div></div><button class="announcement-close" aria-label="Close">&times;</button></div>
+  
+  <nav class="navbar"><div class="nav-container"><a href="index.html" class="nav-brand"><div class="nav-logo"><img src="https://i.ibb.co/rR1Xzw17/Green-background-with-white-badge-202607021301-Photoroom.png" alt="Hassaan Variety Store Logo"></div><div class="nav-brand-text"><span class="nav-brand-main">HASSAAN</span><span class="nav-brand-sub">VARIETY STORE</span></div></a><div class="nav-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="products.html">Products</a><div class="nav-dropdown"><a href="services.html">Services <i class="fas fa-caret-down dd-arrow"></i></a><div class="nav-dd-menu"><a href="packages.html"><i style="background:linear-gradient(135deg,#3B82F6,#1E3A8A);" class="fas fa-sim-card"></i> Mobile Packages</a><div class="dd-divider"></div><a href="wallet.html"><i style="background:linear-gradient(135deg,#10B981,#059669);" class="fas fa-wallet"></i> JazzCash & EasyPaisa</a></div></div><a href="arrivals.html">Construction Supplies</a><a href="repairs.html" class="active">Repairs</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></div><div class="nav-right"><a href="tel:03207789641" class="nav-phone">📞 03207789641</a><a href="https://wa.me/923207789641" class="nav-wa-btn" target="_blank">💬 WhatsApp</a></div><button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button></div></nav>
+  
+  <div class="mobile-menu"><a href="index.html">Home</a><a href="about.html">About</a><a href="products.html">Products</a><a href="services.html" class="mobile-dd-toggle">Services <i class="fas fa-caret-down dd-arrow"></i></a><div class="mobile-dd-sub"><a href="packages.html">📱 Mobile Packages</a><a href="wallet.html">💳 JazzCash & EasyPaisa</a></div><a href="arrivals.html">Construction Supplies</a><a href="repairs.html" class="active">Repairs</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a><div class="mobile-social"><a href="https://web.facebook.com/profile.php?id=100085470305528" target="_blank"><i class="fab fa-facebook-f"></i></a><a href="https://wa.me/923207789641" target="_blank"><i class="fab fa-whatsapp"></i></a><a href="tel:03207789641"><i class="fas fa-phone"></i></a></div></div>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Repair Services</h1>
+      <p>Professional Electrical & Appliance Repairs</p>
+      <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Repair Services</span></div>
+    </div>
+  </section>
+
+  <!-- Repair Services Section -->
+  <section class="section-padding" style="background: var(--off-white);">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-badge">OUR SERVICES</span>
+        <h2 class="section-title">What We Repair</h2>
+        <p class="section-subtitle">Expert repair services for various electrical items and home appliances</p>
+      </div>
+      
+      <div class="repair-grid">
+        <!-- 1. Heater Repair -->
+        <div class="repair-card animate-on-scroll">
+          <div class="repair-img" style="background:none; padding:0; overflow:hidden;"><img src="https://i.ibb.co/gF4FcGV6/Using-the-uploaded-workbench-reference-202606260847.jpg" alt="Heater Repair" style="width:100%;height:100%;object-fit:cover;"></div>
+          <div class="repair-content">
+            <h3>Heater Repair</h3>
+            <p>Professional repair services for all types of electric heaters and water heaters to keep your home warm and comfortable.</p>
+            <ul class="repair-features">
+              <li>Room heater repair</li>
+              <li>Water heater (geyser) repair</li>
+              <li>Heating element replacement</li>
+              <li>Thermostat fixing</li>
+              <li>Wiring and switch repair</li>
+            </ul>
+            <a href="https://wa.me/923207789641?text=Hi%20I%20need%20Heater%20Repair%20service" class="repair-btn" target="_blank"><i class="fab fa-whatsapp"></i> Book Repair</a>
+          </div>
+        </div>
+
+        <!-- 2. Iron Repair -->
+        <div class="repair-card animate-on-scroll">
+          <div class="repair-img" style="background:none; padding:0; overflow:hidden;"><img src="https://i.ibb.co/yC7k9TM/Using-the-uploaded-workbench-reference-202606260849.jpg" alt="Iron Repair" style="width:100%;height:100%;object-fit:cover;"></div>
+          <div class="repair-content">
+            <h3>Iron Repair</h3>
+            <p>Expert repair services for steam irons, dry irons, and heavy-duty pressing irons.</p>
+            <ul class="repair-features">
+              <li>Heating element replacement</li>
+              <li>Thermostat repair</li>
+              <li>Power cord fixing</li>
+              <li>Steam function repair</li>
+              <li>Sole plate cleaning and fixing</li>
+            </ul>
+            <a href="https://wa.me/923207789641?text=Hi%20I%20need%20Iron%20Repair%20service" class="repair-btn" target="_blank"><i class="fab fa-whatsapp"></i> Book Repair</a>
+          </div>
+        </div>
+
+        <!-- 3. Gas Stove Repair -->
+        <div class="repair-card animate-on-scroll">
+          <div class="repair-img" style="background:none; padding:0; overflow:hidden;"><img src="https://i.ibb.co/QB1ynyt/Using-the-uploaded-workbench-reference-202606260850.jpg" alt="Gas Stove Repair" style="width:100%;height:100%;object-fit:cover;"></div>
+          <div class="repair-content">
+            <h3>Gas Stove Repair</h3>
+            <p>Reliable repair services for gas stoves and cooking ranges to keep your kitchen running smoothly.</p>
+            <ul class="repair-features">
+              <li>Burner repair and cleaning</li>
+              <li>Gas leakage fixing</li>
+              <li>Knob and regulator repair</li>
+              <li>Igniter replacement</li>
+              <li>Pipe and connection fitting</li>
+            </ul>
+            <a href="https://wa.me/923207789641?text=Hi%20I%20need%20Gas%20Stove%20Repair%20service" class="repair-btn" target="_blank"><i class="fab fa-whatsapp"></i> Book Repair</a>
+          </div>
+        </div>
+
+        <!-- 4. Extension Board Fix -->
+        <div class="repair-card animate-on-scroll">
+          <div class="repair-img" style="background:none; padding:0; overflow:hidden;"><img src="https://i.ibb.co/HTM4d87W/Using-the-uploaded-workbench-reference-202606260853.jpg" alt="Extension Board Fix" style="width:100%;height:100%;object-fit:cover;"></div>
+          <div class="repair-content">
+            <h3>Extension Board Fix</h3>
+            <p>Quick and safe repair services for extension boards, multi-plugs, and power strips.</p>
+            <ul class="repair-features">
+              <li>Socket replacement</li>
+              <li>Switch repair</li>
+              <li>Wiring fix</li>
+              <li>Fuse and safety fitting</li>
+              <li>New extension board assembly</li>
+            </ul>
+            <a href="https://wa.me/923207789641?text=Hi%20I%20need%20Extension%20Board%20Repair%20service" class="repair-btn" target="_blank"><i class="fab fa-whatsapp"></i> Book Repair</a>
+          </div>
+        </div>
+
+        <!-- 5. Small Appliances -->
+        <div class="repair-card animate-on-scroll">
+          <div class="repair-img" style="background:none; padding:0; overflow:hidden;"><img src="https://i.ibb.co/5x6ZYPNT/Using-the-uploaded-workbench-reference-202606260853-2.jpg" alt="Small Appliances" style="width:100%;height:100%;object-fit:cover;"></div>
+          <div class="repair-content">
+            <h3>Small Appliances</h3>
+            <p>Complete repair services for small kitchen and household appliances at affordable rates.</p>
+            <ul class="repair-features">
+              <li>Blender / juicer repair</li>
+              <li>Mixer grinder repair</li>
+              <li>Toaster repair</li>
+              <li>Kettle repair</li>
+              <li>Hand mixer and small appliance fixing</li>
+            </ul>
+            <a href="https://wa.me/923207789641?text=Hi%20I%20need%20Small%20Appliance%20Repair%20service" class="repair-btn" target="_blank"><i class="fab fa-whatsapp"></i> Book Repair</a>
+          </div>
+        </div>
+
+        <!-- 6. Instant Gas Geyser Repair -->
+        <div class="repair-card animate-on-scroll">
+          <div class="repair-img" style="background:none; padding:0; overflow:hidden;"><img src="https://i.ibb.co/Pzb8S28h/Using-the-uploaded-workbench-reference-202606260853-1.jpg" alt="Instant Gas Geyser Repair" style="width:100%;height:100%;object-fit:cover;"></div>
+          <div class="repair-content">
+            <h3>Instant Gas Geyser Repair</h3>
+            <p>Expert repair services for instant gas geysers and water heating systems. We fix all common geyser problems quickly and safely.</p>
+            <ul class="repair-features">
+              <li>No hot water / low heating issue</li>
+              <li>Gas burner not igniting</li>
+              <li>Water leakage from geyser</li>
+              <li>Thermostat and sensor repair</li>
+              <li>Gas pipe and valve fitting</li>
+            </ul>
+            <a href="https://wa.me/923207789641?text=Hi%20I%20need%20Gas%20Geyser%20Repair%20service" class="repair-btn" target="_blank"><i class="fab fa-whatsapp"></i> Book Repair</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Why Choose Us -->
+      <div class="why-repair">
+        <div class="why-card animate-on-scroll">
+          <i class="fas fa-user-check"></i>
+          <h4>Experienced</h4>
+          <p>Years of repair experience</p>
+        </div>
+        <div class="why-card animate-on-scroll">
+          <i class="fas fa-money-bill-wave"></i>
+          <h4>Affordable</h4>
+          <p>Reasonable service charges</p>
+        </div>
+        <div class="why-card animate-on-scroll">
+          <i class="fas fa-clock"></i>
+          <h4>Quick Service</h4>
+          <p>Fast turnaround time</p>
+        </div>
+        <div class="why-card animate-on-scroll">
+          <i class="fas fa-shield-alt"></i>
+          <h4>Guaranteed</h4>
+          <p>Quality work guaranteed</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact CTA -->
+  <section class="section-padding" style="background: linear-gradient(135deg, var(--secondary), var(--orange-deep)); position: relative; overflow: hidden;">
+    <div style="position:absolute; top:0; left:0; right:0; bottom:0; background: url('data:image/svg+xml,%3Csvg width=&quot;60&quot; height=&quot;60&quot; viewBox=&quot;0 0 60 60&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot;%3E%3Cg fill=&quot;none&quot; fill-rule=&quot;evenodd&quot;%3E%3Cg fill=&quot;%23ffffff&quot; fill-opacity=&quot;0.06&quot;%3E%3Cpath d=&quot;M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z&quot;/%3E%3C/g%3E%3C/g%3E%3C/svg%3E');"></div>
+    <div class="container text-center" style="position: relative; z-index: 2;">
+      <h2 style="color: #fff; margin-bottom: 10px; font-size: 34px;">Need Something Repaired?</h2>
+      <p style="color: rgba(255,255,255,0.95); font-size: 18px; margin-bottom: 8px;">Contact us now for quick and reliable repair services!</p>
+      <p style="color: rgba(255,255,255,0.75); font-size: 14px; margin-bottom: 25px;">Available 6 days a week — Monday to Saturday, 9 AM to 8 PM</p>
+      <div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; margin-bottom: 25px;">
+        <a href="tel:03207789641" class="btn-primary" style="background: #fff; color: var(--secondary); box-shadow: 0 4px 15px rgba(0,0,0,0.15);">📞 Call Now</a>
+        <a href="https://wa.me/923207789641?text=Hi%20I%20need%20Repair%20Service" class="btn-primary" target="_blank" style="box-shadow: 0 4px 15px rgba(0,0,0,0.15);">💬 WhatsApp Us</a>
+      </div>
+      <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; margin-bottom: 18px;">
+        <span style="color: #fff; font-size: 14px; font-weight: 500;">✅ Free Inspection</span>
+        <span style="color: #fff; font-size: 14px; font-weight: 500;">✅ Genuine Parts</span>
+        <span style="color: #fff; font-size: 14px; font-weight: 500;">✅ Service Warranty</span>
+      </div>
+      <p style="color: rgba(255,255,255,0.8); font-size: 14px; margin: 0;">📍 Visit us at Hassaan Variety Store, Chattal, Chakwal</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><div class="footer-logo"><div class="fl-box"><img src="https://i.ibb.co/rR1Xzw17/Green-background-with-white-badge-202607021301-Photoroom.png" alt="Hassaan Variety Store Logo"></div><span class="fl-text">HASSAAN VARIETY STORE</span></div><div class="footer-tagline">"Not We Have, But You Can Create"</div><p>Your trusted community store in Chattal, serving since 2020.</p><div class="footer-social"><a href="https://web.facebook.com/profile.php?id=100085470305528" target="_blank"><i class="fab fa-facebook-f"></i></a><a href="https://wa.me/923207789641" target="_blank"><i class="fab fa-whatsapp"></i></a><a href="tel:03207789641"><i class="fas fa-phone"></i></a></div></div>
+        <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="products.html">Products</a></li><li><a href="services.html">Digital Services</a></li><li><a href="arrivals.html">Construction Supplies</a></li><li><a href="repairs.html">Repair Services</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li><li><a href="services.html#return-policy">Return Policy</a></li></ul></div>
+        <div class="footer-col"><h4>Our Categories</h4><ul><li><a href="products.html">Stationery</a></li><li><a href="products.html">Electrical</a></li><li><a href="products.html">Hardware</a></li><li><a href="products.html">Plumbing</a></li><li><a href="products.html">Tailoring</a></li><li><a href="products.html">Mobile Accessories</a></li><li><a href="services.html">Digital Services</a></li></ul></div>
+        <div class="footer-col"><h4>Get in Touch</h4><ul class="footer-contact"><li><i class="fas fa-map-marker-alt"></i> Main Street, Near Farooqi Masjid, Chattal, Chakwal, Pakistan</li><li><i class="fas fa-phone"></i> <a href="tel:03207789641">03207789641</a></li><li><i class="fab fa-whatsapp"></i> <a href="https://wa.me/923207789641" target="_blank">03207789641</a></li><li><i class="fas fa-envelope"></i> <a href="mailto:hassaanvarietystore@gmail.com">hassaanvarietystore@gmail.com</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2025 Hassaan Variety Store. All Rights Reserved.</p><p>Chattal, Chakwal, Pakistan | Est. 2020 by Muhammad Sajjad</p></div>
+    </div>
+  </footer>
+
+  <div class="floating-btns"><button class="float-btn float-top" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button><a href="tel:03207789641" class="float-btn float-call"><i class="fas fa-phone"></i><span class="tooltip">Call Us</span></a><a href="https://wa.me/923207789641" class="float-btn float-wa" target="_blank"><i class="fab fa-whatsapp"></i><span class="tooltip">Chat on WhatsApp</span></a></div>
+  <script src="script.js"></script>
+</body>
+</html>
